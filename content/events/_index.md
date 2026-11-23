@@ -30,7 +30,7 @@ sections:
         - name: Journals
           description: ACM Transactions on Software Engineering and Methodology (TOSEM); IEEE Transactions on Software Engineering (TSE); Empirical Software Engineering (EMSE); Automated Software Engineering (ASE);  IEEE Transactions on Reliability; Software Evolution and Process; Artificial Intelligence Review; Software and Systems Modeling 
         - name: Conferences & Workshops
-          description: ICST Research Track 2027; ICPC Early Research Achievements Track 2027; ASE Research Track 2026; ASE Tool Demo 2025 and 2026; FSE Artifacts Track 2026; EQUISA Workshop 2026; MSR Main Track 2025; SSBSE Main Track 2025–2026; LLM4Sec 2025; Interware Tool Demo 2025; Genetic Improvement Workshop 2024–2026; ICTSS Challenge 2024; SSBSE RENE/NIER 2024; 
+          description: ISSTA Research Track 2027; ICST Research Track 2027; ICPC Early Research Achievements Track 2027; ASE Research Track 2026; ASE Tool Demo 2025 and 2026; FSE Artifacts Track 2026; EQUISA Workshop 2026; MSR Main Track 2025; SSBSE Main Track 2025–2026; LLM4Sec 2025; Interware Tool Demo 2025; Genetic Improvement Workshop 2024–2026; ICTSS Challenge 2024; SSBSE RENE/NIER 2024; 
 
   - block: features
     content:
