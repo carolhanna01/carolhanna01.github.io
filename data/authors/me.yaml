@@ -53,14 +53,20 @@ education:
     # start: 2015-09-01
     end: 2026
     summary: |
-      Thesis: "Fixing Under Fire: Hot Fixing Time-Critical Software Failures"
+      Thesis: "Fixing Under Fire: Practices, Perspectives, and Automation for Hot Fixing Time-Critical Software Issues".
+
+      Supervised by Prof. Justyna Petke and Prof. Federica Sarro.
+
+      Pass without corrections. UCL Departmental Best Thesis Award 2026 (Runner-Up).
     # button:
     #   text: Download dissertation
     #   url: /resume.pdf
     #   icon: hero/arrow-down-tray
   - degree: MSc Software Systems Engineering
     institution: University College London
-    summary: Distinction
+    summary: |
+      Thesis: "Reinforcement Learning for Mutation Operator Selection in Automated Program Repair".
+      Distinction.
     # start: 2013-09-01
     end: 2022
   - degree: BSc Computer Science
@@ -72,7 +78,7 @@ education:
 
 experience:
 
-  - role: Lecturer/Assistant Professor in Software Engineering
+  - role: Lecturer (Assistant Professor) in Software Engineering
     org: School of Informatics, University of Edinburgh
     start: 2026-11
     # summary: |
