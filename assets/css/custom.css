@@ -17,3 +17,33 @@
   font-size: 1rem !important; /* 16px */
   line-height: 1.7;
 }
+
+/* News list under the profile links */
+.sidebar-news {
+  width: 100%;
+  max-width: 24rem;
+  text-align: left;
+}
+
+.sidebar-news h2 {
+  text-align: center;
+}
+
+.sidebar-news .prose {
+  font-size: 0.9375rem; /* 15px */
+  line-height: 1.6;
+}
+
+/* On phones, scroll the news list so it does not push the bio far down */
+@media (max-width: 767px) {
+  .sidebar-news .prose {
+    max-height: 20rem;
+    overflow-y: auto;
+  }
+}
+
+/* Line the project cards up with the rest of the right column */
+.sidebar-projects .px-6.items-center,
+.sidebar-projects .px-6.items-center > div {
+  padding: 0;
+}
